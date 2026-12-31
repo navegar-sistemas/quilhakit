@@ -1,0 +1,39 @@
+{
+  "name": "@quilhakit/monorepo",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "tipos": "next typegen && tsc --noEmit",
+    "validar": "node scripts/validar-registro.mjs",
+    "gerar": "node scripts/gerar.mjs",
+    "gerar:conferir": "node scripts/gerar.mjs --conferir",
+    "imagens": "node scripts/capturar-imagens.mjs",
+    "test": "npm run test --workspaces --if-present",
+    "verificar": "npm run validar && npm run gerar:conferir && npm test",
+    "testar:pacote": "node scripts/testar-pacote.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^6.0.1",
+    "@fontsource-variable/jetbrains-mono": "^6.0.2",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}

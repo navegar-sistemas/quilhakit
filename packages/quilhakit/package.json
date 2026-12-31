@@ -1,0 +1,60 @@
+{
+  "name": "quilhakit",
+  "version": "0.1.1",
+  "description": "Editable React components for Next.js and Tailwind CSS 4. The CLI copies the source code into your project",
+  "keywords": [
+    "nextjs",
+    "react",
+    "tailwindcss",
+    "components",
+    "ui",
+    "cli",
+    "typescript",
+    "dashboard",
+    "flow-editor",
+    "copy-paste",
+    "agents"
+  ],
+  "author": "Navegar Sistemas <contato@navegarsistemas.com.br>",
+  "license": "MIT",
+  "homepage": "https://github.com/navegar-sistemas/quilhakit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/navegar-sistemas/quilhakit.git",
+    "directory": "packages/quilhakit"
+  },
+  "bugs": {
+    "url": "https://github.com/navegar-sistemas/quilhakit/issues",
+    "email": "contato@navegarsistemas.com.br"
+  },
+  "type": "module",
+  "bin": {
+    "quilhakit": "bin/quilhakit.js"
+  },
+  "exports": {
+    "./registry.json": "./registry.json",
+    "./catalog.json": "./catalog.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/*.js",
+    "src/**/*.js",
+    "registry/**/*.ts",
+    "registry/**/*.tsx",
+    "registry/**/*.css",
+    "registry.json",
+    "catalog.json",
+    "guide.md",
+    "README.pt-BR.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm --prefix ../.. run verificar"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}

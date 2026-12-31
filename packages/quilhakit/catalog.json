@@ -1,0 +1,3445 @@
+{
+  "version": "0.1.1",
+  "icons": [
+    "box",
+    "check",
+    "chevron-down",
+    "chevron-right",
+    "close",
+    "components",
+    "copy",
+    "database",
+    "download",
+    "edit",
+    "external",
+    "flow",
+    "form",
+    "home",
+    "info",
+    "list",
+    "menu",
+    "minus",
+    "phone",
+    "plus",
+    "search",
+    "server",
+    "spinner",
+    "trash",
+    "trend-down",
+    "trend-up",
+    "undo",
+    "upload",
+    "warning"
+  ],
+  "components": [
+    {
+      "name": "button",
+      "title": "Botão",
+      "category": "Ações",
+      "description": "Dispara uma ação. Use só um primário por tela.",
+      "import": "import { Button } from '@/components/ui/button'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/button.tsx"
+      ],
+      "types": [
+        {
+          "name": "ButtonProps",
+          "element": "button",
+          "props": [
+            {
+              "name": "variant",
+              "type": "'primary' | 'secondary' | 'ghost' | 'danger'",
+              "required": false,
+              "default": "'primary'",
+              "description": "Aparência"
+            },
+            {
+              "name": "size",
+              "type": "'sm' | 'md' | 'lg'",
+              "required": false,
+              "default": "'md'",
+              "description": "Altura, espaço interno e tamanho do texto"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "description": "Nome de um ícone ou qualquer elemento"
+            },
+            {
+              "name": "iconPosition",
+              "type": "'left' | 'right'",
+              "required": false,
+              "default": "'left'",
+              "description": "Lado em que o ícone aparece"
+            },
+            {
+              "name": "loading",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Mostra que a ação está em andamento e impede outro clique"
+            },
+            {
+              "name": "fullWidth",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Ocupa toda a largura disponível"
+            },
+            {
+              "name": "href",
+              "type": "string",
+              "required": false,
+              "description": "Transforma o botão em um link do Next.js"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "a da variação",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "a da variação",
+              "description": "Cor do texto e do ícone"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "a da variação",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "5",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "height",
+              "type": "number",
+              "required": false,
+              "default": "a do tamanho",
+              "description": "Altura, em px"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Variações",
+          "file": "variacoes",
+          "code": "import { Button } from '@/components/ui/button'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Button>Publicar</Button>\n      <Button variant=\"secondary\">Cancelar</Button>\n      <Button variant=\"ghost\">Desfazer</Button>\n      <Button variant=\"danger\">Excluir</Button>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Tamanhos",
+          "file": "tamanhos",
+          "code": "import { Button } from '@/components/ui/button'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Button size=\"sm\">Publicar</Button>\n      <Button>Publicar</Button>\n      <Button size=\"lg\">Publicar</Button>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Com ícone",
+          "file": "com-icone",
+          "code": "import { Button } from '@/components/ui/button'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Button icon=\"upload\">Publicar</Button>\n      <Button variant=\"danger\" icon=\"trash\">Excluir</Button>\n      <Button variant=\"secondary\" icon=\"chevron-right\" iconPosition=\"right\">Continuar</Button>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Em andamento, desligado e link",
+          "file": "estados",
+          "code": "import { Button } from '@/components/ui/button'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Button loading>Publicando</Button>\n      <Button disabled>Publicar</Button>\n      <Button variant=\"secondary\" href=\"/ativos\">Ir para Ativos</Button>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { Button } from '@/components/ui/button'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Button background=\"#7c5cff\" borderColor=\"#7c5cff\" color=\"#fff\" radius={99}>\n        Assinar plano\n      </Button>\n      <Button variant=\"secondary\" borderColor=\"#7fddb4\" color=\"#7fddb4\" icon=\"check\" height={48}>\n        Aprovar\n      </Button>\n    </>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "icon-button",
+      "title": "Botão de ícone",
+      "category": "Ações",
+      "description": "Ação sem texto. O rótulo é obrigatório para leitores de tela.",
+      "import": "import { IconButton } from '@/components/ui/icon-button'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/icon-button.tsx"
+      ],
+      "types": [
+        {
+          "name": "IconButtonProps",
+          "element": "button",
+          "props": [
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": true,
+              "description": "Nome de um ícone ou qualquer elemento"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Texto lido por leitores de tela e mostrado ao parar o mouse"
+            },
+            {
+              "name": "variant",
+              "type": "'ghost' | 'outline'",
+              "required": false,
+              "default": "'ghost'",
+              "description": "Sem borda ou com borda"
+            },
+            {
+              "name": "size",
+              "type": "number",
+              "required": false,
+              "default": "36",
+              "description": "Largura e altura do botão, em px"
+            },
+            {
+              "name": "iconSize",
+              "type": "number",
+              "required": false,
+              "default": "17",
+              "description": "Tamanho do ícone, em px"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text)'",
+              "description": "Cor do ícone"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'transparent'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "hoverBackground",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-active)'",
+              "description": "Cor de fundo ao passar o mouse"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "a da variação",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "5",
+              "description": "Arredondamento dos cantos, em px"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Variações",
+          "file": "variacoes",
+          "code": "import { IconButton } from '@/components/ui/icon-button'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <IconButton icon=\"trash\" label=\"Excluir\" />\n      <IconButton icon=\"trash\" label=\"Excluir\" variant=\"outline\" />\n      <IconButton icon=\"trash\" label=\"Excluir\" disabled />\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { IconButton } from '@/components/ui/icon-button'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <IconButton icon=\"plus\" label=\"Adicionar\" size={48} iconSize={22} radius={99} background=\"#ffb84d\" hoverBackground=\"#ffcb7a\" color=\"#0c1522\" />\n      <IconButton icon=\"edit\" label=\"Editar\" variant=\"outline\" color=\"#8fc2ff\" borderColor=\"#8fc2ff\" />\n    </>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "segmented",
+      "title": "Seletor segmentado",
+      "category": "Ações",
+      "description": "Escolhe uma entre poucas opções, sempre à vista.",
+      "import": "import { Segmented } from '@/components/ui/segmented'",
+      "dependencies": [],
+      "registryDependencies": [
+        "ui-utils"
+      ],
+      "files": [
+        "ui/segmented.tsx"
+      ],
+      "types": [
+        {
+          "name": "SegmentedProps",
+          "props": [
+            {
+              "name": "options",
+              "type": "SegmentedOption[]",
+              "required": true,
+              "description": "Opções mostradas, da esquerda para a direita"
+            },
+            {
+              "name": "value",
+              "type": "string",
+              "required": false,
+              "description": "Valor escolhido, quando quem controla é a sua tela"
+            },
+            {
+              "name": "defaultValue",
+              "type": "string",
+              "required": false,
+              "default": "a primeira opção",
+              "description": "Valor inicial, quando o componente se controla sozinho"
+            },
+            {
+              "name": "onChange",
+              "type": "(value: string) => void",
+              "required": false,
+              "description": "Recebe o valor escolhido"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "default": "'Opções'",
+              "description": "Nome do grupo para leitores de tela"
+            },
+            {
+              "name": "height",
+              "type": "number",
+              "required": false,
+              "default": "30",
+              "description": "Altura de cada opção, em px"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-panel)'",
+              "description": "Cor de fundo do grupo"
+            },
+            {
+              "name": "activeBackground",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-active)'",
+              "description": "Cor de fundo da opção escolhida"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-muted)'",
+              "description": "Cor do texto"
+            },
+            {
+              "name": "activeColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text)'",
+              "description": "Cor do texto da opção escolhida"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "6",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "SegmentedOption",
+          "props": [
+            {
+              "name": "value",
+              "type": "string",
+              "required": true,
+              "description": "Valor enviado ao escolher"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Texto do botão"
+            },
+            {
+              "name": "disabled",
+              "type": "boolean",
+              "required": false,
+              "description": "Impede o uso"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Básico",
+          "file": "basico",
+          "code": "'use client'\n\nimport { useState } from 'react'\nimport { Segmented } from '@/components/ui/segmented'\n\nconst cenarios = [\n  { value: 'sucesso', label: 'Sucesso' },\n  { value: 'falha', label: 'Falha' },\n  { value: 'offline', label: 'Sem internet' },\n]\n\nexport default function Exemplo() {\n  const [cenario, setCenario] = useState('sucesso')\n\n  return <Segmented label=\"Cenário\" options={cenarios} value={cenario} onChange={setCenario} />\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { Segmented } from '@/components/ui/segmented'\n\nconst periodos = [\n  { value: 'dia', label: 'Dia' },\n  { value: 'semana', label: 'Semana' },\n  { value: 'mes', label: 'Mês' },\n]\n\nexport default function Exemplo() {\n  return (\n    <Segmented\n      label=\"Período\"\n      options={periodos}\n      defaultValue=\"semana\"\n      activeBackground=\"#ffb84d\"\n      activeColor=\"#0c1522\"\n      height={36}\n      radius={99}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "title": "Campo de texto",
+      "category": "Formulários",
+      "description": "Entrada de uma linha com rótulo, ajuda e erro.",
+      "import": "import { Input } from '@/components/ui/input'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/input.tsx"
+      ],
+      "types": [
+        {
+          "name": "InputProps",
+          "element": "input",
+          "props": [
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "description": "Texto acima do campo"
+            },
+            {
+              "name": "hint",
+              "type": "string",
+              "required": false,
+              "description": "Texto de ajuda abaixo do campo"
+            },
+            {
+              "name": "error",
+              "type": "string",
+              "required": false,
+              "description": "Mensagem de erro. Quando existe, substitui a ajuda e muda a borda"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "description": "Ícone à esquerda"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "260",
+              "description": "Largura do conjunto, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "height",
+              "type": "number",
+              "required": false,
+              "default": "38",
+              "description": "Altura do campo, em px"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-bg)'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border-strong)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "focusColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor da borda quando o campo está em uso"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text)'",
+              "description": "Cor do texto digitado"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "5",
+              "description": "Arredondamento dos cantos, em px"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com ajuda",
+          "file": "com-ajuda",
+          "code": "import { Input } from '@/components/ui/input'\n\nexport default function Exemplo() {\n  return <Input label=\"Nome do ativo\" defaultValue=\"Campo Técnico\" hint=\"Aparece no topo do editor.\" />\n}\n"
+        },
+        {
+          "title": "Com erro",
+          "file": "com-erro",
+          "code": "import { Input } from '@/components/ui/input'\n\nexport default function Exemplo() {\n  return <Input label=\"Nome do ativo\" error=\"Informe um nome.\" />\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { Input } from '@/components/ui/input'\n\nexport default function Exemplo() {\n  return (\n    <Input\n      type=\"email\"\n      label=\"E-mail\"\n      placeholder=\"nome@empresa.com.br\"\n      icon=\"external\"\n      width={320}\n      height={46}\n      radius={10}\n      background=\"#16243a\"\n      focusColor=\"#7fddb4\"\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "title": "Seleção",
+      "category": "Formulários",
+      "description": "Escolhe uma opção de uma lista.",
+      "import": "import { Select } from '@/components/ui/select'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils",
+        "use-dismiss"
+      ],
+      "files": [
+        "ui/select.tsx"
+      ],
+      "types": [
+        {
+          "name": "SelectProps",
+          "props": [
+            {
+              "name": "options",
+              "type": "SelectOption[]",
+              "required": true,
+              "description": "Opções da lista"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "description": "Texto acima do campo"
+            },
+            {
+              "name": "placeholder",
+              "type": "string",
+              "required": false,
+              "default": "'Escolha uma opção'",
+              "description": "Texto mostrado enquanto nada foi escolhido"
+            },
+            {
+              "name": "value",
+              "type": "string",
+              "required": false,
+              "description": "Valor escolhido, quando quem controla é a sua tela"
+            },
+            {
+              "name": "defaultValue",
+              "type": "string",
+              "required": false,
+              "description": "Valor inicial, quando o componente se controla sozinho"
+            },
+            {
+              "name": "onChange",
+              "type": "(value: string) => void",
+              "required": false,
+              "description": "Recebe o valor escolhido"
+            },
+            {
+              "name": "defaultOpen",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Começa com a lista aberta"
+            },
+            {
+              "name": "name",
+              "type": "string",
+              "required": false,
+              "description": "Nome do campo ao enviar um formulário"
+            },
+            {
+              "name": "error",
+              "type": "string",
+              "required": false,
+              "description": "Mensagem de erro abaixo do campo"
+            },
+            {
+              "name": "disabled",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Impede o uso"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "260",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "height",
+              "type": "number",
+              "required": false,
+              "default": "38",
+              "description": "Altura do campo, em px"
+            },
+            {
+              "name": "maxListHeight",
+              "type": "number",
+              "required": false,
+              "default": "240",
+              "description": "Altura máxima da lista antes de rolar, em px"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-bg)'",
+              "description": "Cor de fundo do campo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border-strong)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "accentColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor da borda com a lista aberta e do sinal de escolhido"
+            },
+            {
+              "name": "listBackground",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface)'",
+              "description": "Cor de fundo da lista"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "5",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "SelectOption",
+          "props": [
+            {
+              "name": "value",
+              "type": "string",
+              "required": true,
+              "description": "Valor enviado ao escolher"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Texto da opção"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "description": "Ícone à esquerda do texto"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Fechada",
+          "file": "fechada",
+          "code": "import { Select } from '@/components/ui/select'\n\nconst tipos = [\n  { value: 'mobile', label: 'App mobile' },\n  { value: 'web', label: 'App web' },\n  { value: 'servico', label: 'Serviço' },\n]\n\nexport default function Exemplo() {\n  return <Select label=\"Tipo\" options={tipos} defaultValue=\"mobile\" />\n}\n"
+        },
+        {
+          "title": "Aberta",
+          "file": "aberta",
+          "code": "import { Select } from '@/components/ui/select'\n\nconst tipos = [\n  { value: 'mobile', label: 'App mobile' },\n  { value: 'web', label: 'App web' },\n  { value: 'servico', label: 'Serviço' },\n]\n\nexport default function Exemplo() {\n  return <Select label=\"Tipo\" options={tipos} defaultValue=\"mobile\" defaultOpen />\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "import { Select } from '@/components/ui/select'\n\nconst ambientes = [\n  { value: 'dev', label: 'Desenvolvimento', icon: 'edit' as const },\n  { value: 'homologacao', label: 'Homologação', icon: 'flow' as const },\n  { value: 'producao', label: 'Produção', icon: 'server' as const },\n]\n\nexport default function Exemplo() {\n  return (\n    <Select\n      label=\"Ambiente\"\n      placeholder=\"Onde publicar?\"\n      options={ambientes}\n      width={300}\n      height={46}\n      radius={10}\n      accentColor=\"#7fddb4\"\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "title": "Caixa de seleção",
+      "category": "Formulários",
+      "description": "Liga ou desliga uma opção dentro de um formulário.",
+      "import": "import { Checkbox } from '@/components/ui/checkbox'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/checkbox.tsx"
+      ],
+      "types": [
+        {
+          "name": "CheckboxProps",
+          "element": "input",
+          "props": [
+            {
+              "name": "label",
+              "type": "ReactNode",
+              "required": true,
+              "description": "Texto ao lado da caixa"
+            },
+            {
+              "name": "size",
+              "type": "number",
+              "required": false,
+              "default": "18",
+              "description": "Largura e altura da caixa, em px"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor da caixa marcada"
+            },
+            {
+              "name": "checkColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-on-accent)'",
+              "description": "Cor do sinal de marcado"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border-strong)'",
+              "description": "Cor da borda da caixa desmarcada"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "4",
+              "description": "Arredondamento dos cantos, em px"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Estados",
+          "file": "estados",
+          "code": "import { Checkbox } from '@/components/ui/checkbox'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Checkbox label=\"Exigir login\" defaultChecked />\n      <Checkbox label=\"Registrar acessos\" />\n      <Checkbox label=\"Usar HTTPS\" defaultChecked disabled />\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "import { Checkbox } from '@/components/ui/checkbox'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Checkbox label=\"Tarefa pronta\" defaultChecked size={24} radius={99} color=\"#7fddb4\" />\n      <Checkbox label=\"Aceito os termos\" defaultChecked color=\"#7c5cff\" checkColor=\"#fff\" />\n    </>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "title": "Chave",
+      "category": "Formulários",
+      "description": "Liga ou desliga na hora, sem precisar salvar.",
+      "import": "import { Switch } from '@/components/ui/switch'",
+      "dependencies": [],
+      "registryDependencies": [
+        "ui-utils"
+      ],
+      "files": [
+        "ui/switch.tsx"
+      ],
+      "types": [
+        {
+          "name": "SwitchProps",
+          "element": "input",
+          "props": [
+            {
+              "name": "label",
+              "type": "ReactNode",
+              "required": true,
+              "description": "Texto ao lado da chave"
+            },
+            {
+              "name": "size",
+              "type": "number",
+              "required": false,
+              "default": "22",
+              "description": "Altura da chave, em px. A largura acompanha"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor de fundo quando ligada"
+            },
+            {
+              "name": "offColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border)'",
+              "description": "Cor de fundo quando desligada"
+            },
+            {
+              "name": "thumbColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-on-accent)'",
+              "description": "Cor do círculo quando ligada"
+            },
+            {
+              "name": "offThumbColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text-soft)'",
+              "description": "Cor do círculo quando desligada"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Estados",
+          "file": "estados",
+          "code": "import { Switch } from '@/components/ui/switch'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Switch label=\"Publicar sozinho\" defaultChecked />\n      <Switch label=\"Modo de manutenção\" />\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "import { Switch } from '@/components/ui/switch'\n\nexport default function Exemplo() {\n  return <Switch label=\"Notificações\" defaultChecked size={30} color=\"#7fddb4\" thumbColor=\"#fff\" />\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "search-input",
+      "title": "Busca",
+      "category": "Formulários",
+      "description": "Filtra a lista enquanto a pessoa digita.",
+      "import": "import { SearchInput } from '@/components/ui/search-input'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/search-input.tsx"
+      ],
+      "types": [
+        {
+          "name": "SearchInputProps",
+          "props": [
+            {
+              "name": "placeholder",
+              "type": "string",
+              "required": false,
+              "default": "'Buscar'",
+              "description": "Texto mostrado com o campo vazio"
+            },
+            {
+              "name": "onSearch",
+              "type": "(text: string) => void",
+              "required": false,
+              "description": "Recebe o texto a cada letra, ou depois da espera definida em `delay`"
+            },
+            {
+              "name": "value",
+              "type": "string",
+              "required": false,
+              "description": "Texto digitado, quando quem controla é a sua tela"
+            },
+            {
+              "name": "defaultValue",
+              "type": "string",
+              "required": false,
+              "default": "''",
+              "description": "Texto inicial, quando o componente se controla sozinho"
+            },
+            {
+              "name": "delay",
+              "type": "number",
+              "required": false,
+              "default": "0",
+              "description": "Espera, em ms, antes de chamar onSearch"
+            },
+            {
+              "name": "shortcut",
+              "type": "string",
+              "required": false,
+              "description": "Tecla que, junto com Ctrl ou Command, leva o cursor ao campo. Ex.: \"K\""
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "default": "o placeholder",
+              "description": "Nome para leitores de tela"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "260",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "height",
+              "type": "number",
+              "required": false,
+              "default": "38",
+              "description": "Altura, em px"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-bg)'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border-strong)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "focusColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor da borda quando o campo está em uso"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "5",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com atalho",
+          "file": "com-atalho",
+          "code": "import { SearchInput } from '@/components/ui/search-input'\n\nexport default function Exemplo() {\n  return <SearchInput placeholder=\"Buscar ativo\" shortcut=\"K\" />\n}\n"
+        },
+        {
+          "title": "Filtrando uma lista",
+          "file": "filtrando",
+          "code": "'use client'\n\nimport { useState } from 'react'\nimport { SearchInput } from '@/components/ui/search-input'\n\nconst ativos = ['Campo Técnico', 'Ordens', 'Estoque', 'Equipe']\n\nexport default function Exemplo() {\n  const [busca, setBusca] = useState('')\n  const achados = ativos.filter((nome) => nome.toLowerCase().includes(busca.toLowerCase()))\n\n  return (\n    <div>\n      <SearchInput placeholder=\"Buscar ativo\" onSearch={setBusca} />\n      <p>{achados.join(', ') || 'Nada encontrado.'}</p>\n    </div>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "import { SearchInput } from '@/components/ui/search-input'\n\nexport default function Exemplo() {\n  return <SearchInput placeholder=\"Buscar em tudo\" width={340} height={46} radius={99} background=\"#16243a\" focusColor=\"#8fc2ff\" />\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "title": "Abas",
+      "category": "Navegação",
+      "description": "Troca o conteúdo sem sair da página.",
+      "import": "import { Tabs } from '@/components/ui/tabs'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/tabs.tsx"
+      ],
+      "types": [
+        {
+          "name": "TabsProps",
+          "props": [
+            {
+              "name": "items",
+              "type": "TabItem[]",
+              "required": true,
+              "description": "Abas, da esquerda para a direita"
+            },
+            {
+              "name": "variant",
+              "type": "'line' | 'pill'",
+              "required": false,
+              "default": "'line'",
+              "description": "Com linha embaixo ou com fundo"
+            },
+            {
+              "name": "value",
+              "type": "string",
+              "required": false,
+              "description": "Aba aberta, quando quem controla é a sua tela"
+            },
+            {
+              "name": "defaultValue",
+              "type": "string",
+              "required": false,
+              "default": "a primeira",
+              "description": "Aba inicial, quando o componente se controla sozinho"
+            },
+            {
+              "name": "onChange",
+              "type": "(value: string) => void",
+              "required": false,
+              "description": "Recebe a aba aberta"
+            },
+            {
+              "name": "showCount",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Mostra a contagem de cada aba"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "default": "'Abas'",
+              "description": "Nome do grupo para leitores de tela"
+            },
+            {
+              "name": "accentColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor da linha da aba aberta"
+            },
+            {
+              "name": "activeBackground",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-active)'",
+              "description": "Cor de fundo da aba aberta, na variação com fundo"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-muted)'",
+              "description": "Cor do texto"
+            },
+            {
+              "name": "activeColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text)'",
+              "description": "Cor do texto da aba aberta"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "TabItem",
+          "props": [
+            {
+              "name": "value",
+              "type": "string",
+              "required": true,
+              "description": "Identificador da aba"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Texto da aba"
+            },
+            {
+              "name": "content",
+              "type": "ReactNode",
+              "required": false,
+              "description": "Conteúdo mostrado quando a aba está aberta"
+            },
+            {
+              "name": "count",
+              "type": "number",
+              "required": false,
+              "description": "Número mostrado ao lado do texto, com `showCount`"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "description": "Nome de um ícone ou qualquer elemento"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com linha",
+          "file": "com-linha",
+          "code": "import { Tabs } from '@/components/ui/tabs'\n\nconst abas = [\n  { value: 'passo', label: 'Passo' },\n  { value: 'verificacao', label: 'Verificação' },\n  { value: 'codigo', label: 'Código' },\n]\n\nexport default function Exemplo() {\n  return <Tabs items={abas} />\n}\n"
+        },
+        {
+          "title": "Com fundo e contagem",
+          "file": "com-fundo-e-contagem",
+          "code": "import { Tabs } from '@/components/ui/tabs'\n\nconst abas = [\n  { value: 'passo', label: 'Passo', count: 4 },\n  { value: 'verificacao', label: 'Verificação', count: 0 },\n  { value: 'codigo', label: 'Código', count: 28 },\n]\n\nexport default function Exemplo() {\n  return <Tabs variant=\"pill\" items={abas} showCount />\n}\n"
+        },
+        {
+          "title": "Com conteúdo",
+          "file": "com-conteudo",
+          "code": "import { Tabs } from '@/components/ui/tabs'\n\nconst abas = [\n  { value: 'resumo', label: 'Resumo', content: <p>O serviço Ordens está na versão 2.3.</p> },\n  { value: 'mudancas', label: 'Mudanças', content: <p>A conclusão agora avisa o serviço Equipe.</p> },\n]\n\nexport default function Exemplo() {\n  return <Tabs label=\"Versão\" items={abas} />\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "import { Tabs } from '@/components/ui/tabs'\n\nconst abas = [\n  { value: 'app', label: 'App', icon: 'phone' as const },\n  { value: 'servico', label: 'Serviço', icon: 'server' as const },\n  { value: 'banco', label: 'Banco', icon: 'database' as const },\n]\n\nexport default function Exemplo() {\n  return <Tabs items={abas} defaultValue=\"servico\" accentColor=\"#7fddb4\" activeColor=\"#7fddb4\" />\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "side-nav",
+      "title": "Menu lateral",
+      "category": "Navegação",
+      "description": "Leva às partes de uma área.",
+      "import": "import { SideNav } from '@/components/ui/side-nav'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/side-nav.tsx"
+      ],
+      "types": [
+        {
+          "name": "SideNavProps",
+          "props": [
+            {
+              "name": "items",
+              "type": "SideNavItem[]",
+              "required": true,
+              "description": "Itens, de cima para baixo"
+            },
+            {
+              "name": "variant",
+              "type": "'icons' | 'list'",
+              "required": false,
+              "default": "'icons'",
+              "description": "Ícone em cima do texto ou lista em linha"
+            },
+            {
+              "name": "active",
+              "type": "string",
+              "required": false,
+              "description": "Item aberto, quando quem controla é a sua tela"
+            },
+            {
+              "name": "defaultActive",
+              "type": "string",
+              "required": false,
+              "default": "o primeiro",
+              "description": "Item inicial, quando o componente se controla sozinho"
+            },
+            {
+              "name": "onSelect",
+              "type": "(value: string) => void",
+              "required": false,
+              "description": "Recebe o item escolhido"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "default": "'Menu'",
+              "description": "Nome do menu para leitores de tela"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "84 com ícones, 210 em lista",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-panel)'",
+              "description": "Cor de fundo do menu"
+            },
+            {
+              "name": "activeBackground",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-selected)'",
+              "description": "Cor de fundo do item aberto"
+            },
+            {
+              "name": "accentColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor da marca lateral do item aberto, na variação com ícones"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-muted)'",
+              "description": "Cor do texto e do ícone"
+            },
+            {
+              "name": "activeColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text)'",
+              "description": "Cor do texto e do ícone do item aberto"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "SideNavItem",
+          "props": [
+            {
+              "name": "value",
+              "type": "string",
+              "required": true,
+              "description": "Identificador do item"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Texto do item"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "description": "Nome de um ícone ou qualquer elemento"
+            },
+            {
+              "name": "href",
+              "type": "string",
+              "required": false,
+              "description": "Endereço. Com ele, o item vira um link do Next.js"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Ícones e lista",
+          "file": "icones-e-lista",
+          "code": "import { SideNav } from '@/components/ui/side-nav'\n\nconst partes = [\n  { value: 'casos', label: 'Casos de uso', icon: 'flow' as const },\n  { value: 'api', label: 'API', icon: 'list' as const },\n  { value: 'dominio', label: 'Domínio', icon: 'box' as const },\n  { value: 'banco', label: 'Banco', icon: 'database' as const },\n]\n\nexport default function Exemplo() {\n  return (\n    <>\n      <SideNav items={partes} />\n      <SideNav variant=\"list\" items={partes} />\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { SideNav } from '@/components/ui/side-nav'\n\nconst paginas = [\n  { value: 'inicio', label: 'Visão geral', icon: 'home' as const, href: '/' },\n  { value: 'ativos', label: 'Ativos', icon: 'list' as const, href: '/ativos' },\n  { value: 'novo', label: 'Novo ativo', icon: 'plus' as const, href: '/novo-ativo' },\n]\n\nexport default function Exemplo() {\n  return (\n    <SideNav\n      variant=\"list\"\n      items={paginas}\n      active=\"ativos\"\n      width={240}\n      background=\"#f4f6fa\"\n      color=\"#4a5870\"\n      activeBackground=\"#7c5cff\"\n      activeColor=\"#fff\"\n      radius={12}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "dropdown",
+      "title": "Menu suspenso",
+      "category": "Navegação",
+      "description": "Lista que abre sobre a página, como a troca de ativo.",
+      "import": "import { Dropdown } from '@/components/ui/dropdown'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils",
+        "use-dismiss"
+      ],
+      "files": [
+        "ui/dropdown.tsx"
+      ],
+      "types": [
+        {
+          "name": "DropdownProps",
+          "props": [
+            {
+              "name": "items",
+              "type": "DropdownItem[]",
+              "required": true,
+              "description": "Itens do menu"
+            },
+            {
+              "name": "value",
+              "type": "string",
+              "required": false,
+              "description": "Item destacado"
+            },
+            {
+              "name": "onSelect",
+              "type": "(value: string) => void",
+              "required": false,
+              "description": "Recebe o item escolhido"
+            },
+            {
+              "name": "trigger",
+              "type": "ReactNode",
+              "required": false,
+              "default": "o texto do item destacado",
+              "description": "Conteúdo do botão que abre o menu"
+            },
+            {
+              "name": "placeholder",
+              "type": "string",
+              "required": false,
+              "default": "'Escolher'",
+              "description": "Texto do botão quando nada está destacado"
+            },
+            {
+              "name": "grouped",
+              "type": "boolean",
+              "required": false,
+              "default": "true",
+              "description": "Separa os itens pelos títulos dos grupos"
+            },
+            {
+              "name": "defaultOpen",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Começa aberto"
+            },
+            {
+              "name": "align",
+              "type": "'left' | 'right'",
+              "required": false,
+              "default": "'left'",
+              "description": "Lado do botão com que o menu se alinha"
+            },
+            {
+              "name": "width",
+              "type": "number",
+              "required": false,
+              "default": "230",
+              "description": "Largura do menu, em px"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface)'",
+              "description": "Cor de fundo do menu"
+            },
+            {
+              "name": "activeBackground",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-active)'",
+              "description": "Cor de fundo do item destacado"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "9",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "DropdownItem",
+          "props": [
+            {
+              "name": "value",
+              "type": "string",
+              "required": true,
+              "description": "Identificador do item"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Texto do item"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "description": "Nome de um ícone ou qualquer elemento"
+            },
+            {
+              "name": "iconColor",
+              "type": "string",
+              "required": false,
+              "description": "Cor do ícone"
+            },
+            {
+              "name": "group",
+              "type": "string",
+              "required": false,
+              "description": "Título do grupo em que o item aparece"
+            },
+            {
+              "name": "disabled",
+              "type": "boolean",
+              "required": false,
+              "description": "Impede o uso"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com grupos",
+          "file": "com-grupos",
+          "code": "'use client'\n\nimport { useState } from 'react'\nimport { Dropdown } from '@/components/ui/dropdown'\n\nconst ativos = [\n  { value: 'campo-tecnico', label: 'Campo Técnico', group: 'Apps mobile', icon: 'phone' as const, iconColor: '#7fddb4' },\n  { value: 'ordens', label: 'Ordens', group: 'Serviços', icon: 'server' as const, iconColor: '#ffb84d' },\n  { value: 'estoque', label: 'Estoque', group: 'Serviços', icon: 'server' as const, iconColor: '#ffb84d' },\n]\n\nexport default function Exemplo() {\n  const [ativo, setAtivo] = useState('campo-tecnico')\n\n  return <Dropdown items={ativos} value={ativo} onSelect={setAtivo} defaultOpen />\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "'use client'\n\nimport { Dropdown } from '@/components/ui/dropdown'\nimport { toast } from '@/components/ui/toast'\n\nconst acoes = [\n  { value: 'duplicar', label: 'Duplicar', icon: 'copy' as const },\n  { value: 'baixar', label: 'Baixar', icon: 'download' as const },\n  { value: 'excluir', label: 'Excluir', icon: 'trash' as const, iconColor: '#ff9c8f' },\n]\n\nexport default function Exemplo() {\n  return (\n    <Dropdown\n      trigger=\"Ações\"\n      items={acoes}\n      onSelect={(acao) => toast({ message: `Você escolheu: ${acao}`, tone: 'info' })}\n      width={180}\n      background=\"#0c1522\"\n      radius={12}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "title": "Caminho",
+      "category": "Navegação",
+      "description": "Mostra onde a pessoa está e como voltar.",
+      "import": "import { Breadcrumb } from '@/components/ui/breadcrumb'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/breadcrumb.tsx"
+      ],
+      "types": [
+        {
+          "name": "BreadcrumbProps",
+          "props": [
+            {
+              "name": "items",
+              "type": "(string | BreadcrumbItem)[]",
+              "required": true,
+              "description": "Páginas, do início até a atual. Aceita só o nome ou nome e endereço"
+            },
+            {
+              "name": "separator",
+              "type": "IconProp",
+              "required": false,
+              "default": "'chevron-right'",
+              "description": "Ícone entre as páginas"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "default": "'Caminho'",
+              "description": "Nome para leitores de tela"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-muted)'",
+              "description": "Cor das páginas anteriores"
+            },
+            {
+              "name": "activeColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text)'",
+              "description": "Cor da página atual"
+            },
+            {
+              "name": "fontSize",
+              "type": "number",
+              "required": false,
+              "default": "14",
+              "description": "Tamanho do texto, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "BreadcrumbItem",
+          "props": [
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Nome da página"
+            },
+            {
+              "name": "href",
+              "type": "string",
+              "required": false,
+              "description": "Endereço. Sem ele, o nome aparece como texto"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Básico",
+          "file": "basico",
+          "code": "import { Breadcrumb } from '@/components/ui/breadcrumb'\n\nexport default function Exemplo() {\n  return <Breadcrumb items={['Ativos', 'Ordens', 'ConcluirOrdem']} />\n}\n"
+        },
+        {
+          "title": "Personalizado, com links",
+          "file": "personalizado",
+          "code": "import { Breadcrumb } from '@/components/ui/breadcrumb'\n\nconst paginas = [\n  { label: 'Visão geral', href: '/' },\n  { label: 'Ativos', href: '/ativos' },\n  { label: 'Ordens' },\n]\n\nexport default function Exemplo() {\n  return <Breadcrumb items={paginas} separator={<span>/</span>} fontSize={16} activeColor=\"#ffb84d\" />\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "data-table",
+      "title": "Tabela",
+      "category": "Dados",
+      "description": "Lista registros em colunas.",
+      "import": "import { DataTable } from '@/components/ui/data-table'",
+      "dependencies": [],
+      "registryDependencies": [
+        "badge",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/data-table.tsx"
+      ],
+      "types": [
+        {
+          "name": "DataTableProps",
+          "props": [
+            {
+              "name": "columns",
+              "type": "Column<T>[]",
+              "required": true,
+              "description": "Colunas, da esquerda para a direita"
+            },
+            {
+              "name": "rows",
+              "type": "T[]",
+              "required": true,
+              "description": "Registros da página atual"
+            },
+            {
+              "name": "rowKey",
+              "type": "keyof T & string",
+              "required": false,
+              "default": "a primeira coluna",
+              "description": "Campo que identifica cada registro"
+            },
+            {
+              "name": "statusKey",
+              "type": "keyof T & string",
+              "required": false,
+              "description": "Campo mostrado como etiqueta colorida"
+            },
+            {
+              "name": "statusTones",
+              "type": "Record<string, BadgeTone>",
+              "required": false,
+              "default": "No ar, Em teste, Em campo, Falhou e Rascunho",
+              "description": "Tom da etiqueta para cada valor de situação"
+            },
+            {
+              "name": "density",
+              "type": "'normal' | 'compact'",
+              "required": false,
+              "default": "'normal'",
+              "description": "Altura das linhas"
+            },
+            {
+              "name": "onRowClick",
+              "type": "(row: T) => void",
+              "required": false,
+              "description": "Chamado ao clicar em uma linha"
+            },
+            {
+              "name": "empty",
+              "type": "ReactNode",
+              "required": false,
+              "default": "'Nenhum registro encontrado.'",
+              "description": "Conteúdo mostrado quando não há registros"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "description": "Descrição da tabela para leitores de tela"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "'100%'",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-panel)'",
+              "description": "Cor de fundo das linhas"
+            },
+            {
+              "name": "headerBackground",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface)'",
+              "description": "Cor de fundo do cabeçalho"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border)'",
+              "description": "Cor da borda externa"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "Column",
+          "props": [
+            {
+              "name": "key",
+              "type": "keyof T & string",
+              "required": true,
+              "description": "Campo do registro mostrado na coluna"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Título da coluna"
+            },
+            {
+              "name": "render",
+              "type": "(row: T) => ReactNode",
+              "required": false,
+              "description": "Desenha a célula do seu jeito"
+            },
+            {
+              "name": "align",
+              "type": "'left' | 'center' | 'right'",
+              "required": false,
+              "description": "Alinhamento do conteúdo"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "description": "Largura, em px ou qualquer medida CSS"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com situação",
+          "file": "com-situacao",
+          "code": "import { DataTable } from '@/components/ui/data-table'\n\nconst colunas = [\n  { key: 'nome' as const, label: 'Ativo' },\n  { key: 'tipo' as const, label: 'Tipo' },\n  { key: 'versao' as const, label: 'Versão' },\n  { key: 'situacao' as const, label: 'Situação' },\n]\n\nconst ativos = [\n  { nome: 'Campo Técnico', tipo: 'App mobile', versao: '2.0', situacao: 'Em teste' },\n  { nome: 'Ordens', tipo: 'Serviço', versao: '2.3', situacao: 'No ar' },\n  { nome: 'Estoque', tipo: 'Serviço', versao: '1.1', situacao: 'No ar' },\n]\n\nexport default function Exemplo() {\n  return <DataTable label=\"Ativos\" columns={colunas} rows={ativos} statusKey=\"situacao\" />\n}\n"
+        },
+        {
+          "title": "Compacta",
+          "file": "compacta",
+          "code": "import { DataTable } from '@/components/ui/data-table'\n\nconst colunas = [\n  { key: 'nome' as const, label: 'Ativo' },\n  { key: 'tipo' as const, label: 'Tipo' },\n  { key: 'versao' as const, label: 'Versão' },\n]\n\nconst ativos = [\n  { nome: 'Campo Técnico', tipo: 'App mobile', versao: '2.0' },\n  { nome: 'Ordens', tipo: 'Serviço', versao: '2.3' },\n  { nome: 'Estoque', tipo: 'Serviço', versao: '1.1' },\n]\n\nexport default function Exemplo() {\n  return <DataTable label=\"Ativos\" density=\"compact\" columns={colunas} rows={ativos} />\n}\n"
+        },
+        {
+          "title": "Personalizada, com clique na linha",
+          "file": "personalizada",
+          "code": "'use client'\n\nimport { DataTable, type Column } from '@/components/ui/data-table'\nimport { Progress } from '@/components/ui/progress'\nimport { toast } from '@/components/ui/toast'\n\ntype Pedido = { numero: string; cliente: string; pago: number; etapa: string }\n\nconst pedidos: Pedido[] = [\n  { numero: '1047', cliente: 'Clínica Vértice', pago: 100, etapa: 'Entregue' },\n  { numero: '1048', cliente: 'Padaria Aurora', pago: 40, etapa: 'Atrasado' },\n]\n\nconst colunas: Column<Pedido>[] = [\n  { key: 'numero', label: 'Pedido' },\n  { key: 'cliente', label: 'Cliente' },\n  { key: 'pago', label: 'Pago', render: (pedido) => <Progress value={pedido.pago} width={70} /> },\n  { key: 'etapa', label: 'Etapa' },\n]\n\nexport default function Exemplo() {\n  return (\n    <DataTable\n      label=\"Pedidos\"\n      columns={colunas}\n      rows={pedidos}\n      statusKey=\"etapa\"\n      statusTones={{ Entregue: 'success', Atrasado: 'danger' }}\n      onRowClick={(pedido) => toast({ message: `Pedido ${pedido.numero}`, tone: 'info' })}\n      headerBackground=\"#3a3260\"\n      borderColor=\"#5a4f8f\"\n      radius={12}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "record-card",
+      "title": "Ficha",
+      "category": "Dados",
+      "description": "Resume um item em pares de nome e valor.",
+      "import": "import { RecordCard } from '@/components/ui/record-card'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/record-card.tsx"
+      ],
+      "types": [
+        {
+          "name": "RecordCardProps",
+          "props": [
+            {
+              "name": "title",
+              "type": "ReactNode",
+              "required": true,
+              "description": "Título da ficha"
+            },
+            {
+              "name": "subtitle",
+              "type": "ReactNode",
+              "required": false,
+              "description": "Texto abaixo do título"
+            },
+            {
+              "name": "fields",
+              "type": "RecordField[]",
+              "required": true,
+              "description": "Pares de nome e valor"
+            },
+            {
+              "name": "action",
+              "type": "string",
+              "required": false,
+              "description": "Texto do botão no fim da ficha. Sem ele, o botão não aparece"
+            },
+            {
+              "name": "actionIcon",
+              "type": "IconProp",
+              "required": false,
+              "default": "'edit'",
+              "description": "Ícone do botão"
+            },
+            {
+              "name": "onAction",
+              "type": "() => void",
+              "required": false,
+              "description": "Chamado ao clicar no botão"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "290",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface)'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "headerBackground",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface-strong)'",
+              "description": "Cor de fundo do título"
+            },
+            {
+              "name": "accentColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor do texto abaixo do título e do botão"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border-strong)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "RecordField",
+          "props": [
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Nome do dado"
+            },
+            {
+              "name": "value",
+              "type": "ReactNode",
+              "required": true,
+              "description": "Valor do dado"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com ação",
+          "file": "com-acao",
+          "code": "'use client'\n\nimport { RecordCard } from '@/components/ui/record-card'\nimport { toast } from '@/components/ui/toast'\n\nconst campos = [\n  { label: 'id', value: 'uuid, chave' },\n  { label: 'situacao', value: 'texto' },\n  { label: 'concluida_em', value: 'data e hora' },\n]\n\nexport default function Exemplo() {\n  return (\n    <RecordCard\n      title=\"ordens\"\n      subtitle=\"Tabela\"\n      fields={campos}\n      action=\"Editar tabela\"\n      onAction={() => toast({ message: 'Abrir a edição', tone: 'info' })}\n    />\n  )\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "import { Badge } from '@/components/ui/badge'\nimport { RecordCard } from '@/components/ui/record-card'\n\nconst campos = [\n  { label: 'E-mail', value: 'renata@exemplo.com.br' },\n  { label: 'Plano', value: 'Anual' },\n  { label: 'Situação', value: <Badge tone=\"success\">Ativa</Badge> },\n]\n\nexport default function Exemplo() {\n  return (\n    <RecordCard\n      title=\"Renata Lopes\"\n      subtitle=\"Cliente\"\n      fields={campos}\n      width={330}\n      headerBackground=\"#1d4a3a\"\n      accentColor=\"#7fddb4\"\n      borderColor=\"#2f6b56\"\n      radius={14}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "title": "Etiqueta",
+      "category": "Dados",
+      "description": "Situação curta de um item.",
+      "import": "import { Badge } from '@/components/ui/badge'",
+      "dependencies": [],
+      "registryDependencies": [
+        "ui-utils"
+      ],
+      "files": [
+        "ui/badge.tsx"
+      ],
+      "types": [
+        {
+          "name": "BadgeProps",
+          "props": [
+            {
+              "name": "children",
+              "type": "ReactNode",
+              "required": true,
+              "description": "Texto da etiqueta"
+            },
+            {
+              "name": "tone",
+              "type": "'neutral' | 'info' | 'success' | 'warning' | 'danger'",
+              "required": false,
+              "default": "'neutral'",
+              "description": "Tom, que define as cores"
+            },
+            {
+              "name": "dot",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Mostra um ponto antes do texto"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "a do tom",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "a do tom",
+              "description": "Cor do texto e do ponto"
+            },
+            {
+              "name": "fontSize",
+              "type": "number",
+              "required": false,
+              "default": "13",
+              "description": "Tamanho do texto, em px"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "99",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        {
+          "name": "BadgeTone",
+          "type": "'neutral' | 'info' | 'success' | 'warning' | 'danger'"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Tons",
+          "file": "tons",
+          "code": "import { Badge } from '@/components/ui/badge'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Badge>Rascunho</Badge>\n      <Badge tone=\"info\">Em teste</Badge>\n      <Badge tone=\"success\">No ar</Badge>\n      <Badge tone=\"warning\">Em campo</Badge>\n      <Badge tone=\"danger\">Falhou</Badge>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Com ponto",
+          "file": "com-ponto",
+          "code": "import { Badge } from '@/components/ui/badge'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Badge tone=\"success\" dot>No ar</Badge>\n      <Badge tone=\"danger\" dot>Falhou</Badge>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "import { Badge } from '@/components/ui/badge'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Badge background=\"#7c5cff\" color=\"#fff\">Novo</Badge>\n      <Badge background=\"transparent\" color=\"#8fc2ff\" radius={4} fontSize={12} className=\"border border-[#8fc2ff]\">\n        Beta\n      </Badge>\n    </>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "stat",
+      "title": "Indicador",
+      "category": "Dados",
+      "description": "Um número importante e como ele mudou.",
+      "import": "import { Stat } from '@/components/ui/stat'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/stat.tsx"
+      ],
+      "types": [
+        {
+          "name": "StatProps",
+          "props": [
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "O que o número mede"
+            },
+            {
+              "name": "value",
+              "type": "ReactNode",
+              "required": true,
+              "description": "O número, já formatado"
+            },
+            {
+              "name": "trend",
+              "type": "'up' | 'down' | 'none'",
+              "required": false,
+              "default": "'up'",
+              "description": "Para onde o número foi"
+            },
+            {
+              "name": "change",
+              "type": "string",
+              "required": false,
+              "description": "Texto que explica a mudança. Sem ele, a linha não aparece"
+            },
+            {
+              "name": "goodWhen",
+              "type": "'up' | 'down'",
+              "required": false,
+              "default": "'up'",
+              "description": "Direção boa para este número. Em falhas, por exemplo, use \"down\""
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "200",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "valueSize",
+              "type": "number",
+              "required": false,
+              "default": "27",
+              "description": "Tamanho do número, em px"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text)'",
+              "description": "Cor do número"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface)'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "positiveColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-positive)'",
+              "description": "Cor quando a mudança é boa"
+            },
+            {
+              "name": "negativeColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-negative)'",
+              "description": "Cor quando a mudança é ruim"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Subindo e caindo",
+          "file": "subindo-e-caindo",
+          "code": "import { Stat } from '@/components/ui/stat'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Stat label=\"Execuções hoje\" value=\"12.480\" change=\"8% a mais que ontem\" />\n      <Stat label=\"Execuções hoje\" value=\"11.190\" trend=\"down\" change=\"3% a menos que ontem\" />\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { Stat } from '@/components/ui/stat'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Stat label=\"Falhas hoje\" value=\"49\" trend=\"down\" goodWhen=\"down\" change=\"3% a menos que ontem\" />\n      <Stat label=\"Receita do mês\" value=\"R$ 8.420\" width={240} valueSize={34} color=\"#7fddb4\" background=\"#0c1522\" radius={14} />\n    </>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "bar-chart",
+      "title": "Gráfico de barras",
+      "category": "Dados",
+      "description": "Compara valores entre poucas categorias.",
+      "import": "import { BarChart } from '@/components/ui/bar-chart'",
+      "dependencies": [],
+      "registryDependencies": [
+        "ui-utils"
+      ],
+      "files": [
+        "ui/bar-chart.tsx"
+      ],
+      "types": [
+        {
+          "name": "BarChartProps",
+          "props": [
+            {
+              "name": "data",
+              "type": "BarChartPoint[]",
+              "required": true,
+              "description": "Barras, da esquerda para a direita"
+            },
+            {
+              "name": "highlight",
+              "type": "string",
+              "required": false,
+              "description": "Barra destacada: \"max\" para a maior ou o texto de uma barra"
+            },
+            {
+              "name": "showValues",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Mostra o valor acima de cada barra"
+            },
+            {
+              "name": "formatValue",
+              "type": "(value: number) => string",
+              "required": false,
+              "default": "formato pt-BR",
+              "description": "Como escrever cada valor"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "default": "'Gráfico de barras'",
+              "description": "Descrição do gráfico para leitores de tela"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "340",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "height",
+              "type": "number",
+              "required": false,
+              "default": "120",
+              "description": "Altura da maior barra, em px"
+            },
+            {
+              "name": "gap",
+              "type": "number",
+              "required": false,
+              "default": "9",
+              "description": "Espaço entre as barras, em px"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-chart)'",
+              "description": "Cor das barras"
+            },
+            {
+              "name": "highlightColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor da barra destacada"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "3",
+              "description": "Arredondamento do topo das barras, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "BarChartPoint",
+          "props": [
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Texto abaixo da barra"
+            },
+            {
+              "name": "value",
+              "type": "number",
+              "required": true,
+              "description": "Valor mostrado"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com destaque",
+          "file": "com-destaque",
+          "code": "import { BarChart } from '@/components/ui/bar-chart'\n\nconst execucoes = [\n  { label: 'Seg', value: 62 },\n  { label: 'Ter', value: 78 },\n  { label: 'Qua', value: 54 },\n  { label: 'Qui', value: 91 },\n  { label: 'Sex', value: 84 },\n  { label: 'Sáb', value: 30 },\n  { label: 'Dom', value: 22 },\n]\n\nexport default function Exemplo() {\n  return <BarChart label=\"Execuções por dia\" data={execucoes} highlight=\"max\" showValues />\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "'use client'\n\nimport { BarChart } from '@/components/ui/bar-chart'\n\nconst vendas = [\n  { label: 'Out', value: 4200 },\n  { label: 'Nov', value: 6100 },\n  { label: 'Dez', value: 8420 },\n]\n\nexport default function Exemplo() {\n  return (\n    <BarChart\n      label=\"Vendas por mês\"\n      data={vendas}\n      highlight=\"Dez\"\n      showValues\n      formatValue={(valor) => `R$ ${valor.toLocaleString('pt-BR')}`}\n      width={300}\n      height={150}\n      gap={20}\n      color=\"#3a3260\"\n      highlightColor=\"#c9b8ff\"\n      radius={8}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "icon",
+      "title": "Ícone",
+      "category": "Dados",
+      "description": "Os nomes aceitos na propriedade \"icon\" dos outros componentes.",
+      "import": "import { Icon } from '@/components/ui/icon'",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        "ui/icon.tsx"
+      ],
+      "types": [
+        {
+          "name": "IconProps",
+          "props": [
+            {
+              "name": "name",
+              "type": "IconName",
+              "required": true,
+              "description": "Nome do ícone"
+            },
+            {
+              "name": "size",
+              "type": "number",
+              "required": false,
+              "default": "16",
+              "description": "Largura e altura, em px"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'currentColor'",
+              "description": "Cor do traço. Sem ela, usa a cor do texto em volta"
+            },
+            {
+              "name": "strokeWidth",
+              "type": "number",
+              "required": false,
+              "default": "1.9",
+              "description": "Espessura do traço"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "description": "Texto para leitores de tela. Sem ele, o ícone é tratado como decoração"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        }
+      ],
+      "aliases": [
+        {
+          "name": "IconName",
+          "type": "keyof typeof icons"
+        },
+        {
+          "name": "IconProp",
+          "type": "IconName | ReactElement"
+        }
+      ],
+      "examples": [
+        {
+          "title": "Todos os ícones",
+          "file": "todos",
+          "code": "import { Icon, icons, type IconName } from '@/components/ui/icon'\n\nexport default function Exemplo() {\n  return (\n    <>\n      {(Object.keys(icons) as IconName[]).map((nome) => (\n        <span key={nome} className=\"flex w-28 flex-col items-center gap-2 py-2 text-xs\">\n          <Icon name={nome} size={22} />\n          {nome}\n        </span>\n      ))}\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { Icon } from '@/components/ui/icon'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Icon name=\"database\" size={40} color=\"#7fddb4\" strokeWidth={1.2} />\n      <Icon name=\"flow\" size={40} color=\"#ffb84d\" strokeWidth={2.6} />\n      <Icon name=\"warning\" size={40} color=\"#ff9c8f\" label=\"Atenção\" />\n    </>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "alert",
+      "title": "Aviso",
+      "category": "Retorno",
+      "description": "Informa algo sobre a página ou a ação.",
+      "import": "import { Alert } from '@/components/ui/alert'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/alert.tsx"
+      ],
+      "types": [
+        {
+          "name": "AlertProps",
+          "props": [
+            {
+              "name": "title",
+              "type": "ReactNode",
+              "required": true,
+              "description": "Título do aviso"
+            },
+            {
+              "name": "children",
+              "type": "ReactNode",
+              "required": false,
+              "description": "Texto abaixo do título"
+            },
+            {
+              "name": "tone",
+              "type": "'info' | 'success' | 'warning' | 'danger'",
+              "required": false,
+              "default": "'info'",
+              "description": "Tom, que define as cores e o ícone"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "default": "o do tom",
+              "description": "Ícone à esquerda"
+            },
+            {
+              "name": "action",
+              "type": "string",
+              "required": false,
+              "description": "Texto do botão à direita. Sem ele, o botão não aparece"
+            },
+            {
+              "name": "onAction",
+              "type": "() => void",
+              "required": false,
+              "description": "Chamado ao clicar no botão"
+            },
+            {
+              "name": "onClose",
+              "type": "() => void",
+              "required": false,
+              "description": "Mostra o botão de fechar e é chamado ao clicar nele"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "390",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "a do tom",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "a do tom",
+              "description": "Cor do título, do ícone e do botão"
+            },
+            {
+              "name": "textColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-text)'",
+              "description": "Cor do texto"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Tons",
+          "file": "tons",
+          "code": "import { Alert } from '@/components/ui/alert'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Alert title=\"Versão 2.4 disponível\">Atualize quando puder.</Alert>\n      <Alert tone=\"success\" title=\"Serviço publicado\">A versão 2.3 está no ar.</Alert>\n      <Alert tone=\"warning\" title=\"Entrada sem ligação\">O passo Salvar ordem não recebe a ordem.</Alert>\n      <Alert tone=\"danger\" title=\"A publicação falhou\">O banco não respondeu.</Alert>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Com ação e botão de fechar",
+          "file": "com-acao",
+          "code": "'use client'\n\nimport { useState } from 'react'\nimport { Alert } from '@/components/ui/alert'\nimport { Button } from '@/components/ui/button'\nimport { toast } from '@/components/ui/toast'\n\nexport default function Exemplo() {\n  const [visivel, setVisivel] = useState(true)\n\n  if (!visivel) return <Button onClick={() => setVisivel(true)}>Mostrar de novo</Button>\n\n  return (\n    <Alert\n      tone=\"warning\"\n      title=\"Entrada sem ligação\"\n      action=\"Ver\"\n      onAction={() => toast({ message: 'Abrir o passo', tone: 'info' })}\n      onClose={() => setVisivel(false)}\n    >\n      O passo Salvar ordem não recebe a ordem.\n    </Alert>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { Alert } from '@/components/ui/alert'\n\nexport default function Exemplo() {\n  return (\n    <Alert title=\"Plantão de fim de ano\" icon=\"home\" background=\"#3a3260\" color=\"#c9b8ff\" radius={14} width={420}>\n      O atendimento volta no dia 4 de janeiro.\n    </Alert>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "title": "Diálogo",
+      "category": "Retorno",
+      "description": "Pede uma decisão antes de continuar.",
+      "import": "import { Dialog } from '@/components/ui/dialog'",
+      "dependencies": [],
+      "registryDependencies": [
+        "button",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/dialog.tsx"
+      ],
+      "types": [
+        {
+          "name": "DialogProps",
+          "props": [
+            {
+              "name": "open",
+              "type": "boolean",
+              "required": true,
+              "description": "Mostra ou esconde o diálogo"
+            },
+            {
+              "name": "onClose",
+              "type": "() => void",
+              "required": true,
+              "description": "Chamado ao cancelar, apertar Esc ou clicar fora"
+            },
+            {
+              "name": "title",
+              "type": "ReactNode",
+              "required": true,
+              "description": "Pergunta ou título"
+            },
+            {
+              "name": "children",
+              "type": "ReactNode",
+              "required": false,
+              "description": "Conteúdo abaixo do título. Aceita texto ou campos"
+            },
+            {
+              "name": "confirm",
+              "type": "string",
+              "required": false,
+              "default": "'Confirmar'",
+              "description": "Texto do botão que confirma. Vazio esconde o botão"
+            },
+            {
+              "name": "cancel",
+              "type": "string",
+              "required": false,
+              "default": "'Cancelar'",
+              "description": "Texto do botão que cancela. Vazio esconde o botão"
+            },
+            {
+              "name": "onConfirm",
+              "type": "() => void",
+              "required": false,
+              "description": "Chamado ao confirmar. Quem fecha o diálogo é a sua tela"
+            },
+            {
+              "name": "tone",
+              "type": "'default' | 'danger'",
+              "required": false,
+              "default": "'default'",
+              "description": "Use \"danger\" para ações sem volta"
+            },
+            {
+              "name": "loading",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Mostra que a confirmação está em andamento"
+            },
+            {
+              "name": "closeOnBackdrop",
+              "type": "boolean",
+              "required": false,
+              "default": "true",
+              "description": "Fecha ao clicar fora"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "350",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface)'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border-strong)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "9",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Confirmar",
+          "file": "confirmar",
+          "code": "'use client'\n\nimport { useState } from 'react'\nimport { Button } from '@/components/ui/button'\nimport { Dialog } from '@/components/ui/dialog'\n\nexport default function Exemplo() {\n  const [aberto, setAberto] = useState(false)\n\n  return (\n    <>\n      <Button onClick={() => setAberto(true)}>Publicar Ordens</Button>\n      <Dialog\n        open={aberto}\n        onClose={() => setAberto(false)}\n        onConfirm={() => setAberto(false)}\n        title=\"Publicar Ordens?\"\n        confirm=\"Publicar\"\n      >\n        A versão 2.3 substitui a que está no ar.\n      </Dialog>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Ação sem volta",
+          "file": "acao-sem-volta",
+          "code": "'use client'\n\nimport { useState } from 'react'\nimport { Button } from '@/components/ui/button'\nimport { Dialog } from '@/components/ui/dialog'\n\nexport default function Exemplo() {\n  const [aberto, setAberto] = useState(false)\n\n  return (\n    <>\n      <Button variant=\"danger\" onClick={() => setAberto(true)}>Excluir Estoque</Button>\n      <Dialog\n        tone=\"danger\"\n        open={aberto}\n        onClose={() => setAberto(false)}\n        onConfirm={() => setAberto(false)}\n        title=\"Excluir Estoque?\"\n        confirm=\"Excluir\"\n      >\n        As tabelas e a API deste serviço serão apagadas.\n      </Dialog>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado, com campo",
+          "file": "personalizado",
+          "code": "'use client'\n\nimport { useState } from 'react'\nimport { Button } from '@/components/ui/button'\nimport { Dialog } from '@/components/ui/dialog'\nimport { Input } from '@/components/ui/input'\n\nexport default function Exemplo() {\n  const [aberto, setAberto] = useState(false)\n\n  return (\n    <>\n      <Button variant=\"secondary\" onClick={() => setAberto(true)}>Convidar pessoa</Button>\n      <Dialog\n        open={aberto}\n        onClose={() => setAberto(false)}\n        onConfirm={() => setAberto(false)}\n        title=\"Convidar pessoa\"\n        confirm=\"Enviar convite\"\n        cancel=\"Agora não\"\n        width={440}\n        radius={16}\n        background=\"#0c1522\"\n        borderColor=\"#7fddb4\"\n      >\n        <Input type=\"email\" label=\"E-mail\" placeholder=\"nome@empresa.com.br\" width=\"100%\" />\n      </Dialog>\n    </>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "title": "Notificação",
+      "category": "Retorno",
+      "description": "Confirma uma ação e some sozinha.",
+      "note": "Coloque <Toaster /> uma vez no layout do projeto: import { Toaster } from '@/components/ui/toast'",
+      "import": "import { toast, Toaster } from '@/components/ui/toast'",
+      "dependencies": [],
+      "registryDependencies": [
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/toast.tsx"
+      ],
+      "types": [
+        {
+          "name": "ToasterProps",
+          "props": [
+            {
+              "name": "position",
+              "type": "'bottom-right' | 'bottom-left' | 'bottom-center' | 'top-right' | 'top-left' | 'top-center'",
+              "required": false,
+              "default": "'bottom-right'",
+              "description": "Canto da tela em que as notificações aparecem"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface)'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border-strong)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "accentColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor do botão"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            }
+          ]
+        },
+        {
+          "name": "ToastOptions",
+          "props": [
+            {
+              "name": "message",
+              "type": "string",
+              "required": true,
+              "description": "Texto da notificação"
+            },
+            {
+              "name": "tone",
+              "type": "'success' | 'danger' | 'info'",
+              "required": false,
+              "description": "Tom, que define o ícone e a cor dele"
+            },
+            {
+              "name": "action",
+              "type": "string",
+              "required": false,
+              "description": "Texto do botão. Sem ele, o botão não aparece"
+            },
+            {
+              "name": "onAction",
+              "type": "() => void",
+              "required": false,
+              "description": "Chamado ao clicar no botão"
+            },
+            {
+              "name": "duration",
+              "type": "number",
+              "required": false,
+              "default": "5000",
+              "description": "Tempo na tela, em ms. Use 0 para não sumir sozinha"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "default": "o do tom",
+              "description": "Ícone à esquerda"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Sucesso e erro",
+          "file": "sucesso-e-erro",
+          "code": "'use client'\n\nimport { Button } from '@/components/ui/button'\nimport { toast } from '@/components/ui/toast'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Button onClick={() => toast({ message: 'Alterações salvas', action: 'Desfazer' })}>Salvar</Button>\n      <Button\n        variant=\"secondary\"\n        onClick={() => toast({ tone: 'danger', message: 'Não foi possível salvar', action: 'Tentar de novo' })}\n      >\n        Simular erro\n      </Button>\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "'use client'\n\nimport { Button } from '@/components/ui/button'\nimport { toast } from '@/components/ui/toast'\n\nexport default function Exemplo() {\n  return (\n    <Button\n      variant=\"secondary\"\n      onClick={() =>\n        toast({\n          tone: 'info',\n          icon: 'download',\n          message: 'Relatório pronto',\n          action: 'Baixar',\n          onAction: () => toast({ message: 'Download iniciado' }),\n          duration: 10000,\n        })\n      }\n    >\n      Gerar relatório\n    </Button>\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "title": "Progresso",
+      "category": "Retorno",
+      "description": "Mostra quanto falta de uma tarefa demorada.",
+      "import": "import { Progress } from '@/components/ui/progress'",
+      "dependencies": [],
+      "registryDependencies": [
+        "ui-utils"
+      ],
+      "files": [
+        "ui/progress.tsx"
+      ],
+      "types": [
+        {
+          "name": "ProgressProps",
+          "props": [
+            {
+              "name": "value",
+              "type": "number",
+              "required": true,
+              "description": "Quanto já foi feito"
+            },
+            {
+              "name": "max",
+              "type": "number",
+              "required": false,
+              "default": "100",
+              "description": "Valor que representa a tarefa completa"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "description": "Texto acima da barra"
+            },
+            {
+              "name": "showValue",
+              "type": "boolean",
+              "required": false,
+              "default": "true",
+              "description": "Mostra a porcentagem ao lado do texto"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "280",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "height",
+              "type": "number",
+              "required": false,
+              "default": "8",
+              "description": "Altura da barra, em px"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor da parte feita"
+            },
+            {
+              "name": "completeColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-positive)'",
+              "description": "Cor da barra quando termina"
+            },
+            {
+              "name": "trackColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-active)'",
+              "description": "Cor da parte que falta"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com rótulo",
+          "file": "com-rotulo",
+          "code": "import { Progress } from '@/components/ui/progress'\n\nexport default function Exemplo() {\n  return (\n    <>\n      <Progress label=\"Gerando versão\" value={60} />\n      <Progress label=\"Gerando versão\" value={100} />\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { Progress } from '@/components/ui/progress'\n\nexport default function Exemplo() {\n  return <Progress label=\"Armazenamento\" value={7.2} max={10} width={320} height={14} color=\"#c9b8ff\" trackColor=\"#3a3260\" />\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "empty-state",
+      "title": "Estado vazio",
+      "category": "Retorno",
+      "description": "Explica por que não há nada e o que fazer.",
+      "import": "import { EmptyState } from '@/components/ui/empty-state'",
+      "dependencies": [],
+      "registryDependencies": [
+        "button",
+        "icon",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/empty-state.tsx"
+      ],
+      "types": [
+        {
+          "name": "EmptyStateProps",
+          "props": [
+            {
+              "name": "title",
+              "type": "ReactNode",
+              "required": true,
+              "description": "O que está vazio"
+            },
+            {
+              "name": "text",
+              "type": "ReactNode",
+              "required": false,
+              "description": "O que fazer a seguir"
+            },
+            {
+              "name": "icon",
+              "type": "IconProp",
+              "required": false,
+              "default": "'box'",
+              "description": "Ícone acima do título"
+            },
+            {
+              "name": "iconSize",
+              "type": "number",
+              "required": false,
+              "default": "30",
+              "description": "Tamanho do ícone, em px"
+            },
+            {
+              "name": "action",
+              "type": "string",
+              "required": false,
+              "description": "Texto do botão. Sem ele, o botão não aparece"
+            },
+            {
+              "name": "onAction",
+              "type": "() => void",
+              "required": false,
+              "description": "Chamado ao clicar no botão"
+            },
+            {
+              "name": "actionHref",
+              "type": "string",
+              "required": false,
+              "description": "Endereço do botão, quando ele leva a outra página"
+            },
+            {
+              "name": "children",
+              "type": "ReactNode",
+              "required": false,
+              "description": "Conteúdo extra abaixo do botão"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "320",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'transparent'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border-strong)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "borderStyle",
+              "type": "'dashed' | 'solid' | 'none'",
+              "required": false,
+              "default": "'dashed'",
+              "description": "Estilo da borda"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "9",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com ação",
+          "file": "com-acao",
+          "code": "import { EmptyState } from '@/components/ui/empty-state'\n\nexport default function Exemplo() {\n  return (\n    <EmptyState\n      title=\"Nenhum ativo ainda\"\n      text=\"Crie um app ou serviço para começar.\"\n      action=\"Novo ativo\"\n      actionHref=\"/novo-ativo\"\n    />\n  )\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { EmptyState } from '@/components/ui/empty-state'\n\nexport default function Exemplo() {\n  return (\n    <EmptyState\n      icon=\"search\"\n      iconSize={44}\n      title=\"Nada por aqui\"\n      text=\"Tente outra palavra ou limpe os filtros.\"\n      width={360}\n      background=\"#16243a\"\n      borderStyle=\"none\"\n      radius={16}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "flow-node",
+      "title": "Bloco de fluxo",
+      "category": "Editor de fluxo",
+      "description": "Um passo do fluxo. A cor mostra a camada.",
+      "import": "import { FlowNode } from '@/components/ui/flow-node'",
+      "dependencies": [],
+      "registryDependencies": [
+        "ui-utils"
+      ],
+      "files": [
+        "ui/flow-node.tsx"
+      ],
+      "types": [
+        {
+          "name": "FlowNodeProps",
+          "props": [
+            {
+              "name": "title",
+              "type": "string",
+              "required": true,
+              "description": "Nome do passo"
+            },
+            {
+              "name": "subtitle",
+              "type": "string",
+              "required": false,
+              "description": "De onde o passo vem: classe, rota ou serviço"
+            },
+            {
+              "name": "layer",
+              "type": "'entrada' | 'aplicacao' | 'dominio' | 'portas' | 'erro'",
+              "required": false,
+              "default": "'entrada'",
+              "description": "Camada da arquitetura, que define as cores"
+            },
+            {
+              "name": "inputs",
+              "type": "FlowPin[]",
+              "required": false,
+              "default": "um pino de fluxo",
+              "description": "Pinos da esquerda, de cima para baixo"
+            },
+            {
+              "name": "outputs",
+              "type": "FlowPin[]",
+              "required": false,
+              "default": "um pino de fluxo",
+              "description": "Pinos da direita, de cima para baixo"
+            },
+            {
+              "name": "selected",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Mostra o contorno de seleção"
+            },
+            {
+              "name": "width",
+              "type": "number",
+              "required": false,
+              "default": "158",
+              "description": "Largura, em px"
+            },
+            {
+              "name": "headerBackground",
+              "type": "string",
+              "required": false,
+              "default": "a da camada",
+              "description": "Cor de fundo do título"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "a da camada",
+              "description": "Cor do texto abaixo do título e dos pinos de dados"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-surface)'",
+              "description": "Cor de fundo do corpo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border)'",
+              "description": "Cor do contorno"
+            },
+            {
+              "name": "selectedColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-accent)'",
+              "description": "Cor do contorno de seleção"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "FlowPin",
+          "props": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": true,
+              "description": "Identificador do pino dentro do bloco"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "description": "Texto ao lado do pino"
+            },
+            {
+              "name": "kind",
+              "type": "'flow' | 'data'",
+              "required": false,
+              "description": "\"flow\" para a ordem dos passos, \"data\" para um valor"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "branca no fluxo, a da camada nos dados",
+              "description": "Cor do pino e da ligação"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Camadas",
+          "file": "camadas",
+          "code": "import { FlowNode } from '@/components/ui/flow-node'\n\nconst ordem = { id: 'ordem', label: 'ordem', kind: 'data' as const }\nconst fluxo = { id: 'out' }\n\nexport default function Exemplo() {\n  return (\n    <>\n      <FlowNode layer=\"entrada\" title=\"ConcluirOrdem\" subtitle=\"POST /ordens/:id\" outputs={[fluxo, ordem]} />\n      <FlowNode layer=\"aplicacao\" title=\"Publicar eventos\" subtitle=\"EventBus\" outputs={[fluxo, ordem]} />\n      <FlowNode layer=\"dominio\" title=\"Concluir\" subtitle=\"Ordem\" outputs={[fluxo, ordem]} />\n      <FlowNode layer=\"portas\" title=\"Salvar ordem\" subtitle=\"OrdemRepository\" outputs={[fluxo, ordem]} />\n      <FlowNode layer=\"erro\" title=\"Retornar erro\" subtitle=\"OrdemNaoEmCampo\" outputs={[]} />\n    </>\n  )\n}\n"
+        },
+        {
+          "title": "Selecionado",
+          "file": "selecionado",
+          "code": "import { FlowNode } from '@/components/ui/flow-node'\n\nexport default function Exemplo() {\n  return <FlowNode layer=\"portas\" title=\"Salvar ordem\" subtitle=\"OrdemRepository\" selected />\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "import { FlowNode } from '@/components/ui/flow-node'\n\nexport default function Exemplo() {\n  return (\n    <FlowNode\n      title=\"Gerar resumo\"\n      subtitle=\"Modelo de IA\"\n      headerBackground=\"#7c5cff\"\n      color=\"#d9d0ff\"\n      radius={12}\n      width={200}\n      inputs={[{ id: 'in' }, { id: 'texto', label: 'texto', kind: 'data', color: '#8fc2ff' }]}\n      outputs={[{ id: 'out' }, { id: 'resumo', label: 'resumo', kind: 'data' }]}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "flow-canvas",
+      "title": "Quadro de fluxo",
+      "category": "Editor de fluxo",
+      "description": "Área onde os blocos são ligados. Arraste um bloco, ou selecione e use as setas.",
+      "import": "import { FlowCanvas } from '@/components/ui/flow-canvas'",
+      "dependencies": [],
+      "registryDependencies": [
+        "flow-node",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/flow-canvas.tsx"
+      ],
+      "types": [
+        {
+          "name": "FlowCanvasProps",
+          "props": [
+            {
+              "name": "nodes",
+              "type": "FlowCanvasNode[]",
+              "required": true,
+              "description": "Blocos e a posição de cada um"
+            },
+            {
+              "name": "edges",
+              "type": "FlowEdge[]",
+              "required": false,
+              "default": "[]",
+              "description": "Ligações entre os pinos"
+            },
+            {
+              "name": "onNodesChange",
+              "type": "(nodes: FlowCanvasNode[]) => void",
+              "required": false,
+              "description": "Recebe os blocos com a posição nova. Com ele, quem guarda a posição é a sua tela"
+            },
+            {
+              "name": "selected",
+              "type": "string",
+              "required": false,
+              "description": "Bloco selecionado, quando quem controla é a sua tela"
+            },
+            {
+              "name": "defaultSelected",
+              "type": "string",
+              "required": false,
+              "description": "Bloco selecionado no início"
+            },
+            {
+              "name": "onSelect",
+              "type": "(id: string | undefined) => void",
+              "required": false,
+              "description": "Recebe o bloco escolhido, ou nada ao clicar no fundo"
+            },
+            {
+              "name": "draggable",
+              "type": "boolean",
+              "required": false,
+              "default": "true",
+              "description": "Permite arrastar os blocos"
+            },
+            {
+              "name": "grid",
+              "type": "boolean",
+              "required": false,
+              "default": "true",
+              "description": "Mostra a grade no fundo"
+            },
+            {
+              "name": "gridSize",
+              "type": "number",
+              "required": false,
+              "default": "22",
+              "description": "Espaço entre as linhas da grade, em px"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "460",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "height",
+              "type": "number | string",
+              "required": false,
+              "default": "170",
+              "description": "Altura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-bg)'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "gridColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-line)'",
+              "description": "Cor da grade"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-border)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": false,
+              "default": "'Fluxo'",
+              "description": "Nome do quadro para leitores de tela"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "FlowCanvasNode",
+          "props": [
+            {
+              "name": "id",
+              "type": "string",
+              "required": true,
+              "description": "Identificador do bloco"
+            },
+            {
+              "name": "x",
+              "type": "number",
+              "required": true,
+              "description": "Distância da esquerda, em px"
+            },
+            {
+              "name": "y",
+              "type": "number",
+              "required": true,
+              "description": "Distância do topo, em px"
+            }
+          ]
+        },
+        {
+          "name": "FlowEdge",
+          "props": [
+            {
+              "name": "from",
+              "type": "string",
+              "required": true,
+              "description": "Saída de onde a ligação parte, no formato \"bloco.pino\""
+            },
+            {
+              "name": "to",
+              "type": "string",
+              "required": true,
+              "description": "Entrada aonde a ligação chega, no formato \"bloco.pino\""
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "a do pino de saída",
+              "description": "Cor da ligação"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com grade",
+          "file": "com-grade",
+          "code": "import { FlowCanvas, type FlowCanvasNode } from '@/components/ui/flow-canvas'\n\nconst blocos: FlowCanvasNode[] = [\n  {\n    id: 'concluir',\n    layer: 'dominio',\n    title: 'Concluir',\n    subtitle: 'Ordem',\n    x: 32,\n    y: 28,\n    outputs: [{ id: 'out' }, { id: 'ordem', label: 'ordem', kind: 'data' }],\n  },\n  {\n    id: 'salvar',\n    layer: 'portas',\n    title: 'Salvar ordem',\n    subtitle: 'OrdemRepository',\n    x: 270,\n    y: 28,\n    inputs: [{ id: 'in' }, { id: 'ordem', label: 'ordem', kind: 'data', color: '#7fddb4' }],\n  },\n]\n\nconst ligacoes = [\n  { from: 'concluir.out', to: 'salvar.in' },\n  { from: 'concluir.ordem', to: 'salvar.ordem' },\n]\n\nexport default function Exemplo() {\n  return <FlowCanvas nodes={blocos} edges={ligacoes} defaultSelected=\"salvar\" />\n}\n"
+        },
+        {
+          "title": "Personalizado",
+          "file": "personalizado",
+          "code": "'use client'\n\nimport { useState } from 'react'\nimport { FlowCanvas, type FlowCanvasNode } from '@/components/ui/flow-canvas'\n\nconst inicio: FlowCanvasNode[] = [\n  { id: 'pedido', layer: 'entrada', title: 'Pedido recebido', subtitle: 'POST /pedidos', x: 20, y: 24 },\n  { id: 'cobrar', layer: 'portas', title: 'Cobrar', subtitle: 'Pagamentos', x: 230, y: 90 },\n  { id: 'avisar', layer: 'aplicacao', title: 'Avisar cliente', subtitle: 'E-mail', x: 440, y: 24 },\n]\n\nexport default function Exemplo() {\n  const [blocos, setBlocos] = useState(inicio)\n\n  return (\n    <FlowCanvas\n      label=\"Fluxo do pedido\"\n      nodes={blocos}\n      onNodesChange={setBlocos}\n      edges={[\n        { from: 'pedido.out', to: 'cobrar.in' },\n        { from: 'cobrar.out', to: 'avisar.in', color: '#7fddb4' },\n      ]}\n      width=\"100%\"\n      height={230}\n      gridSize={40}\n      gridColor=\"#1a2a40\"\n      background=\"#0c1522\"\n      radius={14}\n    />\n  )\n}\n"
+        }
+      ]
+    },
+    {
+      "name": "block-palette",
+      "title": "Paleta de blocos",
+      "category": "Editor de fluxo",
+      "description": "Lista os passos que podem entrar no fluxo.",
+      "import": "import { BlockPalette } from '@/components/ui/block-palette'",
+      "dependencies": [],
+      "registryDependencies": [
+        "search-input",
+        "ui-utils"
+      ],
+      "files": [
+        "ui/block-palette.tsx"
+      ],
+      "types": [
+        {
+          "name": "BlockPaletteProps",
+          "props": [
+            {
+              "name": "groups",
+              "type": "PaletteGroup[]",
+              "required": true,
+              "description": "Grupos de passos"
+            },
+            {
+              "name": "onAdd",
+              "type": "(value: string) => void",
+              "required": false,
+              "description": "Recebe o passo escolhido"
+            },
+            {
+              "name": "searchable",
+              "type": "boolean",
+              "required": false,
+              "default": "false",
+              "description": "Mostra o campo de busca"
+            },
+            {
+              "name": "searchPlaceholder",
+              "type": "string",
+              "required": false,
+              "default": "'Buscar passo'",
+              "description": "Texto do campo de busca vazio"
+            },
+            {
+              "name": "empty",
+              "type": "string",
+              "required": false,
+              "default": "'Nenhum passo com esse nome.'",
+              "description": "Texto mostrado quando a busca não acha nada"
+            },
+            {
+              "name": "width",
+              "type": "number | string",
+              "required": false,
+              "default": "230",
+              "description": "Largura, em px ou qualquer medida CSS"
+            },
+            {
+              "name": "maxHeight",
+              "type": "number",
+              "required": false,
+              "description": "Altura máxima antes de rolar, em px"
+            },
+            {
+              "name": "background",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-panel)'",
+              "description": "Cor de fundo"
+            },
+            {
+              "name": "borderColor",
+              "type": "string",
+              "required": false,
+              "default": "'var(--ui-line)'",
+              "description": "Cor da borda"
+            },
+            {
+              "name": "radius",
+              "type": "number",
+              "required": false,
+              "default": "7",
+              "description": "Arredondamento dos cantos, em px"
+            },
+            {
+              "name": "className",
+              "type": "string",
+              "required": false,
+              "description": "Classes extras, para margem e posição"
+            }
+          ]
+        },
+        {
+          "name": "PaletteItem",
+          "props": [
+            {
+              "name": "value",
+              "type": "string",
+              "required": true,
+              "description": "Identificador do passo"
+            },
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Texto do passo"
+            }
+          ]
+        },
+        {
+          "name": "PaletteGroup",
+          "props": [
+            {
+              "name": "label",
+              "type": "string",
+              "required": true,
+              "description": "Nome do grupo"
+            },
+            {
+              "name": "color",
+              "type": "string",
+              "required": false,
+              "default": "a cor de destaque",
+              "description": "Cor do nome e dos marcadores"
+            },
+            {
+              "name": "items",
+              "type": "(string | PaletteItem)[]",
+              "required": true,
+              "description": "Passos do grupo. Aceita só o nome ou identificador e nome"
+            }
+          ]
+        }
+      ],
+      "aliases": [],
+      "examples": [
+        {
+          "title": "Com busca",
+          "file": "com-busca",
+          "code": "'use client'\n\nimport { BlockPalette } from '@/components/ui/block-palette'\nimport { toast } from '@/components/ui/toast'\n\nconst passos = [\n  { label: 'Portas', color: '#f3a0c8', items: ['Carregar ordem', 'Salvar ordem'] },\n  { label: 'Domínio', color: '#7fddb4', items: ['Concluir', 'Reagendar'] },\n]\n\nexport default function Exemplo() {\n  return <BlockPalette searchable groups={passos} onAdd={(passo) => toast({ message: `${passo} adicionado` })} />\n}\n"
+        },
+        {
+          "title": "Personalizada",
+          "file": "personalizada",
+          "code": "import { BlockPalette } from '@/components/ui/block-palette'\n\nconst passos = [\n  { label: 'Mensagens', color: '#8fc2ff', items: [{ value: 'email', label: 'Enviar e-mail' }, { value: 'sms', label: 'Enviar SMS' }] },\n  { label: 'Decisões', color: '#ffb84d', items: ['Se / senão', 'Esperar'] },\n]\n\nexport default function Exemplo() {\n  return <BlockPalette groups={passos} width={260} background=\"#16243a\" borderColor=\"#4b6488\" radius={14} />\n}\n"
+        }
+      ]
+    }
+  ]
+}

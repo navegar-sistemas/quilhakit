@@ -1,0 +1,119 @@
+{
+  "button": [
+    { "arquivo": "variacoes", "titulo": "Variações" },
+    { "arquivo": "tamanhos", "titulo": "Tamanhos" },
+    { "arquivo": "com-icone", "titulo": "Com ícone" },
+    { "arquivo": "estados", "titulo": "Em andamento, desligado e link" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "icon-button": [
+    { "arquivo": "variacoes", "titulo": "Variações" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "segmented": [
+    { "arquivo": "basico", "titulo": "Básico" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "input": [
+    { "arquivo": "com-ajuda", "titulo": "Com ajuda" },
+    { "arquivo": "com-erro", "titulo": "Com erro" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "select": [
+    { "arquivo": "fechada", "titulo": "Fechada" },
+    { "arquivo": "aberta", "titulo": "Aberta", "altura": 260 },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ],
+  "checkbox": [
+    { "arquivo": "estados", "titulo": "Estados" },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ],
+  "switch": [
+    { "arquivo": "estados", "titulo": "Estados" },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ],
+  "search-input": [
+    { "arquivo": "com-atalho", "titulo": "Com atalho" },
+    { "arquivo": "filtrando", "titulo": "Filtrando uma lista" },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ],
+  "tabs": [
+    { "arquivo": "com-linha", "titulo": "Com linha" },
+    { "arquivo": "com-fundo-e-contagem", "titulo": "Com fundo e contagem" },
+    { "arquivo": "com-conteudo", "titulo": "Com conteúdo" },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ],
+  "side-nav": [
+    { "arquivo": "icones-e-lista", "titulo": "Ícones e lista" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "dropdown": [
+    { "arquivo": "com-grupos", "titulo": "Com grupos", "altura": 290 },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "breadcrumb": [
+    { "arquivo": "basico", "titulo": "Básico" },
+    { "arquivo": "personalizado", "titulo": "Personalizado, com links" }
+  ],
+  "data-table": [
+    { "arquivo": "com-situacao", "titulo": "Com situação" },
+    { "arquivo": "compacta", "titulo": "Compacta" },
+    { "arquivo": "personalizada", "titulo": "Personalizada, com clique na linha" }
+  ],
+  "record-card": [
+    { "arquivo": "com-acao", "titulo": "Com ação" },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ],
+  "badge": [
+    { "arquivo": "tons", "titulo": "Tons" },
+    { "arquivo": "com-ponto", "titulo": "Com ponto" },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ],
+  "stat": [
+    { "arquivo": "subindo-e-caindo", "titulo": "Subindo e caindo" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "bar-chart": [
+    { "arquivo": "com-destaque", "titulo": "Com destaque" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "icon": [
+    { "arquivo": "todos", "titulo": "Todos os ícones" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "alert": [
+    { "arquivo": "tons", "titulo": "Tons" },
+    { "arquivo": "com-acao", "titulo": "Com ação e botão de fechar" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "dialog": [
+    { "arquivo": "confirmar", "titulo": "Confirmar" },
+    { "arquivo": "acao-sem-volta", "titulo": "Ação sem volta" },
+    { "arquivo": "personalizado", "titulo": "Personalizado, com campo" }
+  ],
+  "toast": [
+    { "arquivo": "sucesso-e-erro", "titulo": "Sucesso e erro" },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ],
+  "progress": [
+    { "arquivo": "com-rotulo", "titulo": "Com rótulo" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "empty-state": [
+    { "arquivo": "com-acao", "titulo": "Com ação" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "flow-node": [
+    { "arquivo": "camadas", "titulo": "Camadas" },
+    { "arquivo": "selecionado", "titulo": "Selecionado" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "flow-canvas": [
+    { "arquivo": "com-grade", "titulo": "Com grade" },
+    { "arquivo": "personalizado", "titulo": "Personalizado" }
+  ],
+  "block-palette": [
+    { "arquivo": "com-busca", "titulo": "Com busca" },
+    { "arquivo": "personalizada", "titulo": "Personalizada" }
+  ]
+}

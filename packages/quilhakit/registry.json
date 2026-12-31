@@ -1,0 +1,285 @@
+{
+  "theme": "styles/theme.css",
+  "base": ["ui-utils"],
+  "items": [
+    {
+      "name": "button",
+      "type": "component",
+      "title": "Botão",
+      "category": "Ações",
+      "description": "Dispara uma ação. Use só um primário por tela.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/button.tsx"]
+    },
+    {
+      "name": "icon-button",
+      "type": "component",
+      "title": "Botão de ícone",
+      "category": "Ações",
+      "description": "Ação sem texto. O rótulo é obrigatório para leitores de tela.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/icon-button.tsx"]
+    },
+    {
+      "name": "segmented",
+      "type": "component",
+      "title": "Seletor segmentado",
+      "category": "Ações",
+      "description": "Escolhe uma entre poucas opções, sempre à vista.",
+      "dependencies": [],
+      "registryDependencies": ["ui-utils"],
+      "files": ["ui/segmented.tsx"]
+    },
+    {
+      "name": "input",
+      "type": "component",
+      "title": "Campo de texto",
+      "category": "Formulários",
+      "description": "Entrada de uma linha com rótulo, ajuda e erro.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/input.tsx"]
+    },
+    {
+      "name": "select",
+      "type": "component",
+      "title": "Seleção",
+      "category": "Formulários",
+      "description": "Escolhe uma opção de uma lista.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils", "use-dismiss"],
+      "files": ["ui/select.tsx"]
+    },
+    {
+      "name": "checkbox",
+      "type": "component",
+      "title": "Caixa de seleção",
+      "category": "Formulários",
+      "description": "Liga ou desliga uma opção dentro de um formulário.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/checkbox.tsx"]
+    },
+    {
+      "name": "switch",
+      "type": "component",
+      "title": "Chave",
+      "category": "Formulários",
+      "description": "Liga ou desliga na hora, sem precisar salvar.",
+      "dependencies": [],
+      "registryDependencies": ["ui-utils"],
+      "files": ["ui/switch.tsx"]
+    },
+    {
+      "name": "search-input",
+      "type": "component",
+      "title": "Busca",
+      "category": "Formulários",
+      "description": "Filtra a lista enquanto a pessoa digita.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/search-input.tsx"]
+    },
+    {
+      "name": "tabs",
+      "type": "component",
+      "title": "Abas",
+      "category": "Navegação",
+      "description": "Troca o conteúdo sem sair da página.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/tabs.tsx"]
+    },
+    {
+      "name": "side-nav",
+      "type": "component",
+      "title": "Menu lateral",
+      "category": "Navegação",
+      "description": "Leva às partes de uma área.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/side-nav.tsx"]
+    },
+    {
+      "name": "dropdown",
+      "type": "component",
+      "title": "Menu suspenso",
+      "category": "Navegação",
+      "description": "Lista que abre sobre a página, como a troca de ativo.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils", "use-dismiss"],
+      "files": ["ui/dropdown.tsx"]
+    },
+    {
+      "name": "breadcrumb",
+      "type": "component",
+      "title": "Caminho",
+      "category": "Navegação",
+      "description": "Mostra onde a pessoa está e como voltar.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/breadcrumb.tsx"]
+    },
+    {
+      "name": "data-table",
+      "type": "component",
+      "title": "Tabela",
+      "category": "Dados",
+      "description": "Lista registros em colunas.",
+      "dependencies": [],
+      "registryDependencies": ["badge", "ui-utils"],
+      "files": ["ui/data-table.tsx"]
+    },
+    {
+      "name": "record-card",
+      "type": "component",
+      "title": "Ficha",
+      "category": "Dados",
+      "description": "Resume um item em pares de nome e valor.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/record-card.tsx"]
+    },
+    {
+      "name": "badge",
+      "type": "component",
+      "title": "Etiqueta",
+      "category": "Dados",
+      "description": "Situação curta de um item.",
+      "dependencies": [],
+      "registryDependencies": ["ui-utils"],
+      "files": ["ui/badge.tsx"]
+    },
+    {
+      "name": "stat",
+      "type": "component",
+      "title": "Indicador",
+      "category": "Dados",
+      "description": "Um número importante e como ele mudou.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/stat.tsx"]
+    },
+    {
+      "name": "bar-chart",
+      "type": "component",
+      "title": "Gráfico de barras",
+      "category": "Dados",
+      "description": "Compara valores entre poucas categorias.",
+      "dependencies": [],
+      "registryDependencies": ["ui-utils"],
+      "files": ["ui/bar-chart.tsx"]
+    },
+    {
+      "name": "icon",
+      "type": "component",
+      "title": "Ícone",
+      "category": "Dados",
+      "description": "Os nomes aceitos na propriedade \"icon\" dos outros componentes.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": ["ui/icon.tsx"]
+    },
+    {
+      "name": "alert",
+      "type": "component",
+      "title": "Aviso",
+      "category": "Retorno",
+      "description": "Informa algo sobre a página ou a ação.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/alert.tsx"]
+    },
+    {
+      "name": "dialog",
+      "type": "component",
+      "title": "Diálogo",
+      "category": "Retorno",
+      "description": "Pede uma decisão antes de continuar.",
+      "dependencies": [],
+      "registryDependencies": ["button", "ui-utils"],
+      "files": ["ui/dialog.tsx"]
+    },
+    {
+      "name": "toast",
+      "type": "component",
+      "title": "Notificação",
+      "category": "Retorno",
+      "description": "Confirma uma ação e some sozinha.",
+      "dependencies": [],
+      "registryDependencies": ["icon", "ui-utils"],
+      "files": ["ui/toast.tsx"],
+      "note": "Coloque <Toaster /> uma vez no layout do projeto: import { Toaster } from '@/components/ui/toast'"
+    },
+    {
+      "name": "progress",
+      "type": "component",
+      "title": "Progresso",
+      "category": "Retorno",
+      "description": "Mostra quanto falta de uma tarefa demorada.",
+      "dependencies": [],
+      "registryDependencies": ["ui-utils"],
+      "files": ["ui/progress.tsx"]
+    },
+    {
+      "name": "empty-state",
+      "type": "component",
+      "title": "Estado vazio",
+      "category": "Retorno",
+      "description": "Explica por que não há nada e o que fazer.",
+      "dependencies": [],
+      "registryDependencies": ["button", "icon", "ui-utils"],
+      "files": ["ui/empty-state.tsx"]
+    },
+    {
+      "name": "flow-node",
+      "type": "component",
+      "title": "Bloco de fluxo",
+      "category": "Editor de fluxo",
+      "description": "Um passo do fluxo. A cor mostra a camada.",
+      "dependencies": [],
+      "registryDependencies": ["ui-utils"],
+      "files": ["ui/flow-node.tsx"]
+    },
+    {
+      "name": "flow-canvas",
+      "type": "component",
+      "title": "Quadro de fluxo",
+      "category": "Editor de fluxo",
+      "description": "Área onde os blocos são ligados. Arraste um bloco, ou selecione e use as setas.",
+      "dependencies": [],
+      "registryDependencies": ["flow-node", "ui-utils"],
+      "files": ["ui/flow-canvas.tsx"]
+    },
+    {
+      "name": "block-palette",
+      "type": "component",
+      "title": "Paleta de blocos",
+      "category": "Editor de fluxo",
+      "description": "Lista os passos que podem entrar no fluxo.",
+      "dependencies": [],
+      "registryDependencies": ["search-input", "ui-utils"],
+      "files": ["ui/block-palette.tsx"]
+    },
+    {
+      "name": "use-dismiss",
+      "type": "hook",
+      "title": "useDismiss",
+      "description": "Fecha um menu ao clicar fora dele ou apertar Esc.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": ["hooks/use-dismiss.ts"]
+    },
+    {
+      "name": "ui-utils",
+      "type": "lib",
+      "title": "Utilitários",
+      "description": "As funções cn e css e o contorno de foco usados pelos componentes.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": ["lib/ui-utils.ts"]
+    }
+  ]
+}

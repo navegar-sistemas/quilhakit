@@ -1,0 +1,57 @@
+/*
+ * Tema dos componentes. Mude um valor aqui e todos os componentes acompanham.
+ * O init copia este bloco para o CSS global do projeto.
+ */
+:root {
+  /* fundos, do mais escuro para o mais claro */
+  --ui-bg: #0a121d;
+  --ui-panel: #0c1522;
+  --ui-surface: #16243a;
+  --ui-surface-strong: #20334f;
+  --ui-selected: #1e2e45;
+  --ui-active: #263a55;
+
+  /* linhas */
+  --ui-line: #24354b;
+  --ui-border: #34496a;
+  --ui-border-strong: #4b6488;
+
+  /* textos */
+  --ui-text: #e8eef7;
+  --ui-text-soft: #c4d0e2;
+  --ui-muted: #9daec6;
+
+  /* destaque */
+  --ui-accent: #ffb84d;
+  --ui-on-accent: #0c1522;
+
+  /* tons: fundo e texto */
+  --ui-neutral-bg: #263a55;
+  --ui-neutral-text: #c4d0e2;
+  --ui-info-bg: #1f3f66;
+  --ui-info-text: #b9daff;
+  --ui-success-bg: #1d4a3a;
+  --ui-success-text: #a5ebcd;
+  --ui-warning-bg: #54401a;
+  --ui-warning-text: #ffd899;
+  --ui-danger-bg: #5e2624;
+  --ui-danger-text: #ffc9c3;
+  --ui-danger-border: #a34a44;
+
+  /* sinais sobre fundo escuro */
+  --ui-positive: #7fddb4;
+  --ui-negative: #ff9c8f;
+  --ui-chart: #5c86b8;
+
+  /* camadas do editor de fluxo: fundo e texto */
+  --ui-layer-entrada-bg: #3a3260;
+  --ui-layer-entrada-text: #c9b8ff;
+  --ui-layer-aplicacao-bg: #54401a;
+  --ui-layer-aplicacao-text: #ffb84d;
+  --ui-layer-dominio-bg: #1d4a3a;
+  --ui-layer-dominio-text: #7fddb4;
+  --ui-layer-portas-bg: #55304a;
+  --ui-layer-portas-text: #f3a0c8;
+  --ui-layer-erro-bg: #5e2624;
+  --ui-layer-erro-text: #ff9c8f;
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "label": "Ações",
+    "items": [
+      {
+        "id": "componentes/button",
+        "label": "Botão"
+      },
+      {
+        "id": "componentes/icon-button",
+        "label": "Botão de ícone"
+      },
+      {
+        "id": "componentes/segmented",
+        "label": "Seletor segmentado"
+      }
+    ]
+  },
+  {
+    "label": "Formulários",
+    "items": [
+      {
+        "id": "componentes/input",
+        "label": "Campo de texto"
+      },
+      {
+        "id": "componentes/select",
+        "label": "Seleção"
+      },
+      {
+        "id": "componentes/checkbox",
+        "label": "Caixa de seleção"
+      },
+      {
+        "id": "componentes/switch",
+        "label": "Chave"
+      },
+      {
+        "id": "componentes/search-input",
+        "label": "Busca"
+      }
+    ]
+  },
+  {
+    "label": "Navegação",
+    "items": [
+      {
+        "id": "componentes/tabs",
+        "label": "Abas"
+      },
+      {
+        "id": "componentes/side-nav",
+        "label": "Menu lateral"
+      },
+      {
+        "id": "componentes/dropdown",
+        "label": "Menu suspenso"
+      },
+      {
+        "id": "componentes/breadcrumb",
+        "label": "Caminho"
+      }
+    ]
+  },
+  {
+    "label": "Dados",
+    "items": [
+      {
+        "id": "componentes/data-table",
+        "label": "Tabela"
+      },
+      {
+        "id": "componentes/record-card",
+        "label": "Ficha"
+      },
+      {
+        "id": "componentes/badge",
+        "label": "Etiqueta"
+      },
+      {
+        "id": "componentes/stat",
+        "label": "Indicador"
+      },
+      {
+        "id": "componentes/bar-chart",
+        "label": "Gráfico de barras"
+      },
+      {
+        "id": "componentes/icon",
+        "label": "Ícone"
+      }
+    ]
+  },
+  {
+    "label": "Retorno",
+    "items": [
+      {
+        "id": "componentes/alert",
+        "label": "Aviso"
+      },
+      {
+        "id": "componentes/dialog",
+        "label": "Diálogo"
+      },
+      {
+        "id": "componentes/toast",
+        "label": "Notificação"
+      },
+      {
+        "id": "componentes/progress",
+        "label": "Progresso"
+      },
+      {
+        "id": "componentes/empty-state",
+        "label": "Estado vazio"
+      }
+    ]
+  },
+  {
+    "label": "Editor de fluxo",
+    "items": [
+      {
+        "id": "componentes/flow-node",
+        "label": "Bloco de fluxo"
+      },
+      {
+        "id": "componentes/flow-canvas",
+        "label": "Quadro de fluxo"
+      },
+      {
+        "id": "componentes/block-palette",
+        "label": "Paleta de blocos"
+      }
+    ]
+  }
+]
